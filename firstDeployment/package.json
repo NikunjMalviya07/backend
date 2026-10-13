@@ -1,0 +1,17 @@
+{
+  "name": "first-backend-project",
+  "version": "1.0.0",
+  "description": "This is my first backend project, where I will learn how to deploy backend",
+  "license": "ISC",
+  "author": "Nikunj Malviya",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.7",
+    "express": "^5.3.0"
+  }
+}
